@@ -3,7 +3,9 @@
 </h1>
 
 
+<div align="center">
 <a href="https://git-wrapped.com/2026/KodeckJames"><img src="https://git-wrapped.com/api/github/wrapped-card?username=KodeckJames&theme=0" alt="@KodeckJames's GitHub Wrapped 2026" width="600" /></a>
+</div>
 
 
 <div align="center">
