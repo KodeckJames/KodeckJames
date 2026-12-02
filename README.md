@@ -2,9 +2,9 @@
     <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=40&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hello,+World!+👋;+I'm+Kodeck+James;" />
 </h1>
 
-<div align="center">
+
 <a href="https://git-wrapped.com/2026/KodeckJames"><img src="https://git-wrapped.com/api/github/wrapped-card?username=KodeckJames&theme=0" alt="@KodeckJames's GitHub Wrapped 2026" width="600" /></a>
-</div>
+
 
 <div align="center">
 <a href="https://app.daily.dev/kodeckjames"><img src="https://api.daily.dev/devcards/v2/98kdPV0FtPTo92XuX8QmS.png?type=wide&r=dil" width="652" alt="Kodeck James's Dev Card"/></a>
