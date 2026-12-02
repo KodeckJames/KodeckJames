@@ -3,7 +3,7 @@
 </h1>
 
 <div align="center">
-[![@KodeckJames's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=KodeckJames&theme=0)](https://git-wrapped.com/2026/KodeckJames)
+<a href="https://git-wrapped.com/2026/KodeckJames"><img src="https://git-wrapped.com/api/github/wrapped-card?username=KodeckJames&theme=0" alt="@KodeckJames's GitHub Wrapped 2026" width="600" /></a>
 </div>
 
 <div align="center">
