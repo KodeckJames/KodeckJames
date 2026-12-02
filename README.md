@@ -3,6 +3,10 @@
 </h1>
 
 <div align="center">
+[![@KodeckJames's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=KodeckJames&theme=0)](https://git-wrapped.com/2026/KodeckJames)
+</div>
+
+<div align="center">
 <a href="https://app.daily.dev/kodeckjames"><img src="https://api.daily.dev/devcards/v2/98kdPV0FtPTo92XuX8QmS.png?type=wide&r=dil" width="652" alt="Kodeck James's Dev Card"/></a>
 </div>
 <h1 align="center">
